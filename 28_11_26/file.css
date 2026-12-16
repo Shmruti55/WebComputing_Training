@@ -1,0 +1,45 @@
+h1{
+    color: rgb(121, 121, 246);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-style: dotted;
+}
+
+body{ 
+background: linear-gradient(to left, pink,rgb(252, 174, 187),rgb(247, 161, 175), rgb(253, 157, 173), 
+rgb(244, 118, 139));
+background-repeat: no-repeat;
+background-attachment:scroll;
+background-image: url("./Image1.jpg");
+background-size:cover;
+background-position: center;}
+
+#p1{
+    font-family: Ballet,'Franklin Gothic Medium', 'Arial Narrow';
+    border-style: groove;
+    border-color: aquamarine;
+    border-width: 2px;
+    border-radius: 3px;
+}
+
+#p2{
+    font-family: 'Times New Roman';
+border: 2px blue double; 
+background: linear-gradient(to left, rgb(116, 2, 82),magenta, aqua, aquamarine);}
+
+
+#p3{
+    display: inline-block;
+    font-family: cursive;
+    border-top: 2px red double;
+    border-bottom: 5px rgb(12, 180, 227) dotted;
+    border-left: 10px magenta dashed;
+    border-right: 3px rgb(5, 247, 146) groove;
+}
+
+
+.d2{color:aliceblue;font-size: 20px;}
+.d1{text-decoration: underline;
+text-decoration-color: blueviolet;
+text-decoration-style: wavy;
+font-weight: 100;
+color:aliceblue; font-style: italic;}

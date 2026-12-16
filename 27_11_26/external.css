@@ -1,0 +1,60 @@
+/* /* body { 
+    background-color: rgb(197, 240, 247);
+}
+
+h1{
+    background-color: red;
+}
+
+/* <!--targeting using id--> */
+/* #p1{
+    background-color: beige;
+}
+
+#p2{
+    background-color: rgb(165, 165, 5);
+}
+
+
+#p3{
+    background-color: rgb(11, 232, 107);
+}
+
+#p4{background-color: rgb(232, 11, 228);} */
+
+/* #p2{
+    background-color: rgb(300, 79, 130);
+} */
+
+
+/* <!--targeting using class --> */
+/* .even{
+    background-color: rgb(11, 232, 107); 
+    font-size: 60px;
+}
+
+.odd{
+    background-color: rgb(225, 11, 232);
+    font-size: 20px;
+} */
+
+/* p{color: yellowgreen;}
+div div p{ color: aqua;} */
+
+/* div + p{background-color: aquamarine; 
+    color: blue ;}
+
+/* targetting to div id */
+/* h3#heading3 {font-size: 80px;} */
+
+/* targetting to div class */
+/* h3.language {color:blue;} */ 
+
+/* div > div> p{background-color: rgb(33, 5, 212); 
+    color: rgb(0, 255, 187) ;} */ 
+     /* div>p:last-child{color: "red";} */
+
+/* div>p:nth-child(2){color: rgb(4, 4, 162);} */
+
+div>p:nth-of-type(even){color: rgb(8, 8, 242);}
+div>p:nth-of-type(odd){color: rgb(242, 8, 39);}

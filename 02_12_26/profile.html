@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+       
+</head>
+
+<body>
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="" href="#">Shmruti Patro</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#MainNavBar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="MainNavBar" class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">About me</a></li>
+                    <li class="nav-item"><a class="nav-link" href=#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href=#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href=#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href=#contact">Contact</a></li>
+
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- Hero section -->
+    <section class=" d-flex min-vh-100 align-items-center " style="background-color: rgb(177, 177, 177);">>
+        <!-- <h1 >This is Hero Section</h1> -->
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <!-- Introduction -->
+                <div class="col-12 col-lg-6">
+                    <p class="text-info text-uppercase fw-bold">Hello, I'm</p>
+                    <h1 class="diplay-2 fw-bold">Shmruti Patro</h1>
+                    <h5 class="text-secondary">Student, Aspiring Web Developer</h5>
+                    <p class="my-3 lead">Hello, I'm a student of xyz college of Engineering,
+                        and I'm aspiring to become a Web Developer</p>
+                    <a class="btn btn-primary btn-lg me-2">View my projects</a>
+                    <a class="btn btn-primary btn-lg me-2">Contact me</a>
+
+                </div>
+                <!-- Profile Picture -->
+                <div class="col-12 col-lg-6 text-center">
+                    <img src="Image2.jpg" class="img-fluid rounded-circle border border-5 border-dark"
+                        style="height: 250px; width: 250px; ">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main section  -->
+    <div class="container-fluid p-3">
+        <div class="row g-2">
+            <!-- Sidebar -->
+            <aside class="col-12 col-lg-3 bg-light">
+                <div class="bg-white border border-3 p-3 h-100">
+                    <h4 class="mb-3">Quick navigation</h4>
+                </div>
+            </aside>
+
+            <!-- main content area  -->
+            <main class="col-12 col-lg-9 border border-3">
+
+                <!-- about section  -->
+                <section id="About" class="bg-white border border-2 rounded p-4 mt-3">
+                    <h3 class="mb-3">About Me</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque magni reprehenderit corrupti,
+                        autem
+                        consequatur ipsa, doloremque repellat natus aliquam blanditiis suscipit repellendus quis
+                        deserunt,
+                        doloribus nobis reiciendis enim? Vero, voluptates?</p>
+                </section>
+
+                <!-- skills  -->
+                <section id="skills" class="bg-white border border-2 rounded p-4 mb-3 mt-3">
+                    <h3 class="mb-3">My skills</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque magni reprehenderit corrupti,
+                        autem
+                        consequatur ipsa, doloremque repellat natus aliquam blanditiis suscipit repellendus quis
+                        deserunt,
+                        doloribus nobis reiciendis enim? Vero, voluptates?</p>
+
+                    <!-- carousel -->
+                    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+
+                                <img src="https://toppng.com/uploads/preview/html5-logo-vector-free-download-11574222422da5narngo7.png"
+                                    class="d-block mx-auto" alt="html" width="100px" height="100px">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://depotimage.com/wp-content/uploads/2025/01/CSS-Logo-PNG-768x768.png.webp"
+                                    class="d-block mx-auto " alt="css" width="100px" height="100px">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://i.pinimg.com/originals/ec/51/b0/ec51b026341cc2bdf0d7170a36da010f.png"
+                                    class="d-block mx-auto" alt="python" width="100px" height="100px">
+                            </div>
+                        </div>
+
+                        <!-- buttons -->
+                        <button class="carousel-control-prev bg-dark" type="button"
+                            data-bs-target="#carouselExampleSlidesOnly" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+
+                        <button class="carousel-control-next bg-dark" type="button"
+                            data-bs-target="#carouselExampleSlidesOnly" data-bs-slide="next">
+
+                            <span class="carousel-control-next-icon " aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- experience  -->
+                <section id="experience" class="bg-white border border-2 rounded p-4 mb-3">
+                    <h3 class="mb-3">Experience I have</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque magni reprehenderit corrupti,
+                        autem
+                        consequatur ipsa, doloremque repellat natus aliquam blanditiis suscipit repellendus quis
+                        deserunt,
+                        doloribus nobis reiciendis enim? Vero, voluptates?</p>
+                </section>
+
+
+            </main>
+
+            <!-- Footer section  -->
+            <footer class="bg-light text-dark rounded-1 mt-3 p-3">
+                <div class="row g-2">
+                    <div class="col-12 col-lg-4">
+                        <h5>Quick links</h5>
+                        <ul>
+                            <li>
+                                <a href="https://github.com">Github</a>
+                            </li>
+                            <li><a href="https://linkedin.com">Linkedin</a>
+
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-12 col-lg-4">
+                        <h5><a href="https://gmail.com">Gmail</a></h5>
+                        <p class="text-secondary">This is my Gmail</p>
+                    </div>
+
+
+                    <div class="col-12 col-lg-4">
+                        <h5><a class="text-dark" href="#">Contact no.</a></h5>
+                        <p class="text-secondary">Contact me</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+
+</body>
+
+</html>

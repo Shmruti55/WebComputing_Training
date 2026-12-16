@@ -1,0 +1,25 @@
+.navbar
+{
+    background-color: #171923;
+    color: ivory;
+}
+
+.navbar-brand{
+    color:#F4F0E8; font-weight: 600; font-size: 1.2rem;
+}
+
+.navbar-nav .nav-link{
+    color: #F4F0E8; font-style: 500; transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover{
+    color: #FF796C;
+}
+
+.navbar-toggler {
+    border-color: #F4F0E8;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
