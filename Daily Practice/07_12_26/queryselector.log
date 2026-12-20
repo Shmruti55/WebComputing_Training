@@ -1,0 +1,17 @@
+document.querySelector("h2")
+<h2 id=​"ijk">​This is a subheading​</h2>​
+document.querySelector(".para")
+<p class=​"para">​…​</p>​
+document.querySelectorAll(".para")
+NodeList(2) [p.para, p.para]
+let paras = 
+document.querySelectorAll(".para")
+undefined
+paras[1].innerhtml
+undefined
+paras
+NodeList(2) [p.para, p.para]0: p.para1: p.paralength: 2[[Prototype]]: NodeList
+paras[1]
+<p class=​"para">​"Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed iure dolore voluptatibus ipsam nemo doloribus quidem esse maiores, animi obcaecati dolorum, quo enim autem, delectus dignissimos voluptate fugit sunt debitis."</p>​
+paras[1].innerHTML
+'Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed iure dolore voluptatibus ipsam nemo\n        doloribus quidem esse maiores, animi obcaecati dolorum, quo enim autem, delectus dignissimos voluptate fugit\n        sunt debitis.'

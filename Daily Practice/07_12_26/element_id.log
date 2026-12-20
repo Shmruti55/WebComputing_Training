@@ -1,0 +1,12 @@
+document.getElem
+undefined
+document.getElementById("xyz")
+<h1 id=​"xyz">​Hello this is DOM​</h1>​
+let greet_heading = document.getElementById("xyz")
+undefined
+greet_heading
+<h1 id=​"xyz">​Hello this is DOM​</h1>​
+greet_heading.innerHTML
+'Hello this is DOM'
+greet_heading.innerHTML ="bye"
+'bye'

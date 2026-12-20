@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> My webpage </h1>
+    <hr>
+    <h2>form 1(basic input)</h2>
+    <form action="submit.php " method="post"></form>
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" placeholder="Enter your username">
+
+    <br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter your password">
+
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email">
+
+    <br><br>
+
+    <button type="submit" style="height: 200px; width :200">Register</button>
+
+    </form>
+    <br>
+    <hr>
+    <h2>form 2</h2>
+    <form action="" method="get">
+        <label for="user">Name:</label>
+        <input type="text" id="name" name="user"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="text" id="password" name="" Password><br><br>
+
+        <label for="number">Number:</label>
+        <input type="number" id="num" name="num"><br><br>
+
+        <label for="Url">Url:</label>
+        <input type="url" id="url" name="" url><br><br>
+
+        <button type="submit"> submit</button><br><br>
+        <button type="reset">reset</button>
+    </form>
+
+    <hr>
+    <h2>form3</h2>
+    <br>
+    <form action="">
+        <label for="dob">name:</label>
+        <input type="date" name="dob" id="dob"><br> <br>
+
+        <label for="time">preffered time:</label>
+        <input type="time" name="title" id="time"><br> <br>
+
+        <label for="dtl">date time:</label>
+        <input type="datetime-local" name="dtl" id="dtl"><br> <br>
+
+        <label for="month">month:</label>
+        <input type="month" name="month" id="month"><br> <br>
+
+        <label for="week">week:</label>
+        <input type="week" name="week" id="week"><br> <br>
+
+        <button type="submit"> submit </button>
+
+    </form>
+    <br>
+    <hr>
+    <h2>form4</h2>
+    <form action="">
+        <p>select your subs</p>
+        <label for="interest_html">html:</label>
+        <input type="checkbox" name="interest" id="interest_html" value="html"><br> <br>
+
+        <label for="interest_css">css:</label>
+        <input type="checkbox" name="interest" id="interest_css" value="css"><br> <br>
+
+        <label for="interest_js">js:</label>
+        <input type="checkbox" name="interest" id="interest_js" value="js"><br> <br>
+
+        <label for="interest_python">python:</label>
+        <input type="checkbox" name="interest" id="interest_python" value="python"><br> <br>
+
+        <label for="interest_java">Java:</label>
+        <input type="checkbox" name="interest" id="interest_java" value="java"><br> <br>
+
+        <label for="gender">male:</label>
+        <input type="radio" name="gender" id="gender" value="male"><br> <br>
+
+        <label for="geder">female:</label>
+        <input type="radio" name="gender" id="gender" value="female"><br> <br>
+    </form>
+
+    <hr>
+    <h2>form5</h2>
+    <br>
+    <form action="">
+        <label for="subjects">Choose a subject</label><br>
+        <select name="subjects" id="value" required>
+
+            <option value="">select any</option>
+            <option value="html">html</option><br><br>
+            <option value="css">css</option><br><br>
+            <option value="js">js</value><br><br>
+        </select>
+
+        <button type="submit">submit</button>
+    </form>
+
+    <hr>
+    <h2>form6</h2>
+    <br>
+    <form action="">
+        <select name="technology" id="tech" required>
+            <optgroup label="Web Dev">
+                <option value="html">Hypertext Markup Language</option><br><br>
+                <option value="css">Cascading Style Sheet</option><br><br>
+                <option value="js">Java Script</value><br><br>
+            </optgroup>
+
+            <optgroup label="Programming">
+                <option value="python">Pyhton</option><br><br>
+                <option value="java">Java</option><br><br>
+                <option value="c++">C++</value><br><br>
+            </optgroup>
+        </select>
+        <br>
+        <label for="f">feedback</label>
+        <br>
+        textarea name="f" id="" rows="" cols="" placeholder="please provide your feedback" maxlength="50">
+
+        </textarea>
+    </form>
+
+    <hr>
+    <h2>form7
+    </h2>
+    <br>
+    <form action="" enctype="multipart/form-data">
+        <label for="file">upload your attachment</label><br>
+        <input type="file" accept=".png,.jpeg,.jpg">
+        <br><br>
+        <label for="file">upload your multiple files</label>
+        <br>
+        <input type="file" accept="image/*, .pdf">
+
+        <br><br>
+        <input type="color" id="colour" name="" value="ff0000">
+
+        <br>
+        <input type="range" min="1" max="10" value="5">
+
+        <br>
+        <label for="">this is a diabled input</label>
+        <input type ="text" id="" name="" value="xyz" disabled>
+
+        <br>
+        <label for="">this is a read only input</label>
+        <input type ="text" id="" name="" value="abc" read only>
+    </form>
+</body>
+
+</html>

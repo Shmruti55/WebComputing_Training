@@ -1,0 +1,22 @@
+let heading =document.getElementById("xyz")
+undefined
+heading
+<h1 id=​"xyz">​Hello this is DOM​</h1>​
+heading.style
+CSSStyleDeclaration {accentColor: '', additiveSymbols: '', alignContent: '', alignItems: '', alignSelf: '', …}
+heading.style.color = "red"
+'red'
+heading.style.fontSize = "80px"
+'80px'
+heading.style.fontsty = "80px"
+'80px'
+heading.style.fontStyle = arial
+VM2045:1 Uncaught ReferenceError: arial is not defined
+    at <anonymous>:1:27
+(anonymous) @ VM2045:1
+heading.style.border = "blue"
+'blue'
+heading.style.border = "solid red 3px"
+'solid red 3px'
+heading.style.backgroundColor = "yellow"
+'yellow'

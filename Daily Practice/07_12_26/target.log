@@ -1,0 +1,20 @@
+document.getElementsByClassName("Para")
+HTMLCollection []
+let heading=
+    document.getElementsByTagName("h1")
+undefined
+heading.innerHTML()
+VM1285:1 Uncaught TypeError: heading.innerHTML is not a function
+    at <anonymous>:1:9
+(anonymous) @ VM1285:1
+let heading=
+document.getElementsByTagName("h1")
+undefined
+heading.innerHTML()
+VM1295:1 Uncaught TypeError: heading.innerHTML is not a function
+    at <anonymous>:1:9
+(anonymous) @ VM1295:1
+document.getElementsByTagName("h1")
+HTMLCollection [h1#xyz, xyz: h1#xyz]
+document.getElementsByTagName("html")
+HTMLCollection [html]

@@ -1,0 +1,19 @@
+document.createElement("li")
+<li>​</li>​
+let new_sub =
+document.createElement("li")
+undefined
+new_sub.innerHTML = "Chemistry"
+'Chemistry'
+document.getElementById("subjects")
+<ul id=​"subjects">​…​</ul>​
+document.getElementById("subjects").appendchild(new_sub)
+VM2723:1 Uncaught TypeError: document.getElementById(...).appendchild is not a function
+    at <anonymous>:1:37
+(anonymous) @ VM2723:1
+document.getElementById("subjects").appendChild(new_sub)
+<li>​…​</li>​
+new_sub.remove
+ƒ remove() { [native code] }
+new_sub.remove()
+undefined
