@@ -6,7 +6,7 @@ name: Deploy Static Website to S3
     branches:
       - main
     paths:
-      - 'project-static-website-cicd/**'
+      - 'Projects/project-static-website-cicd/**'
       - '.github/workflows/deploy-s3.yml'
 
   workflow_dispatch:
